@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.fechas {
+  background-color: black;
+  color: #fff;
+  font-family: Raleway, Verdana, Tahoma, sans-serif;
+}
+
+.easy {
+  background-color: rgb(28, 1, 42);
+  color: #fff;
+  font-family: Raleway, Verdana, Tahoma, sans-serif;
+  font-size: clamp(32px, 8vw, 64px);
+  text-align: center;
+}
+
+.hard {
+  background-color: rgb(28, 1, 42);
+  color: #fff;
+  font-family: Raleway, Verdana, Tahoma, sans-serif;
+  font-size: clamp(32px, 8vw, 64px);
+  text-align: center;
+}
+
+.cronograma {
+  background-color: darkorchid;
+  color: #fff;
+  font-family: Raleway, Verdana, Tahoma, sans-serif;
+  font-size: clamp(32px, 8vw, 64px);
+}
+
+.parrafo {
+  margin: 5% 20%;
+}
+
+.easy-span {
+  background-color: bisque;
+  color: blueviolet;
+  padding: 4px;
+}
